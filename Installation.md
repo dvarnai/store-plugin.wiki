@@ -1,0 +1,1 @@
+The installation of this plugin is very simple. Once you downloaded all the files, you just have to upload them and restart the server. Make sure you don't have any store plugins installed.
